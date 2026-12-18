@@ -98,6 +98,18 @@
     </description>
     <releases>
         <!-- https://dl.google.com/android/studio/patches/updates.xml -->
+        <release date="2026-12-17" version="2026.2.3.7">
+            <url type="details">https://developer.android.com/studio/releases/fixed-bugs/studio/2026.2.3#android-studio-rabbit-3-|-2026.2.3-patch-1</url>
+            <description>
+                <p>Android Studio Rabbit 3 | 2026.2.3 Patch 1</p>
+                <p>Android Gradle Plugin 9.5.3</p>
+                <ul>
+                    <li>Migrate Views to Jetpack Compose.</li>
+                    <li>Progress UI for long-running agent tasks.</li>
+                    <li>Journeys with Gemini.</li>
+                </ul>
+            </description>
+        </release>
         <release date="2026-12-07" version="2026.2.3.6">
             <url type="details">https://developer.android.com/studio/releases</url>
             <description>
@@ -141,19 +153,6 @@
             <description>
                 <p>Android Studio Rabbit 2 | 2026.2.2 Patch 1</p>
                 <p>Android Gradle Plugin 9.5.1</p>
-                <ul>
-                    <li>Bring Your Own Agent (BYOA): Integrate your preferred coding agents.</li>
-                    <li>Agentic fixes with LeakCanary.</li>
-                    <li>Discover, install, and manage Android skills in Android Studio.</li>
-                    <li>AI Change Review and Guided Walkthrough.</li>
-                </ul>
-            </description>
-        </release>
-        <release date="2026-10-28" version="2026.2.2.8">
-            <url type="details">https://developer.android.com/studio/releases/past-releases/as-rabbit-2-release-notes</url>
-            <description>
-                <p>Android Studio Rabbit 2 | 2026.2.2</p>
-                <p>Android Gradle Plugin 9.5.0</p>
                 <ul>
                     <li>Bring Your Own Agent (BYOA): Integrate your preferred coding agents.</li>
                     <li>Agentic fixes with LeakCanary.</li>

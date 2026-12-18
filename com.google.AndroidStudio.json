@@ -104,12 +104,12 @@
         {
           "type": "extra-data",
           "filename": "android-studio.tar.gz",
-          "size": 1575864130,
+          "size": 1575850090,
           "only-arches": [
             "x86_64"
           ],
-          "url": "https://dl.google.com/dl/android/studio/ide-zips/2026.2.3.6/android-studio-rabbit3-linux.tar.gz",
-          "sha256": "bf835cefceb7caaa38666d89b67b6b2502cd75e33f0d7e1c39a33b5f349f0889"
+          "url": "https://dl.google.com/dl/android/studio/ide-zips/2026.2.3.7/android-studio-rabbit3-patch1-linux.tar.gz",
+          "sha256": "f2f7667e61226e0550d41f3382cd3da68774464b99146d5daa2e744bfda9cad9"
         },
         {
           "type": "script",
